@@ -11,15 +11,15 @@ jobs:
 
         steps:
             - name: Checkout code
-            uses: actions/checkout@v4
+              uses: actions/checkout@v4
 
             - name: Print GitHub context info
-            run: |
+              run: |
                 echo "Triggered by: ${{ github.actor }}"
                 echo "Branch/Ref: ${{ github.ref }}"
                 echo "Commit ID: ${{ github.sha }}"
 
             - name: List files in repo
-            run: ls -la
-            
+              run: ls -la
+
 
